@@ -107,20 +107,24 @@ An assembly test program is also included in the repository.
 
 ```text
 Breadboard-Computer/
-├── README.md
+├── assets/
 ├── docs/
 │   ├── ISA.md
 │   ├── architecture.md
 │   ├── microarchitecture.md
 │   ├── memory-map.md
-│   └── hardware.md
-└── src/
-    ├── assembler/
-    │   └── assembler.py
-    ├── microcode/
-    │   └── microcode_generator.py
-    └── examples/
-        └── test_program.asm
+│   ├── hardware.md
+│   └── instruction-execution.md
+├── src/
+│   ├── assembler/
+│   │   └── assembler.py
+│   ├── microcode/
+│   │   └── microcode_generator.py
+│   └── examples/
+│       └── test_program.asm
+├── .gitignore
+├── LICENSE.md
+└── README.md
 ```
 
 ## Documentation
@@ -145,4 +149,5 @@ Planned improvements include:
 
 ## License
 
-License information will be added in a future update.
+- This project is licensed under the MIT License.
+- See the [LICENSE](LICENSE.md) file for details.
