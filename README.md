@@ -131,7 +131,7 @@ Breadboard-Computer/
 
 | Document | Description |
 |---|---|
-| [Architecture](docs/architecture.md) | Overall processor architecture |
+| [Architecture](docs/Architecture.md) | Overall processor architecture |
 | [ISA Reference](docs/ISA.md) | Instruction set and encoding |
 | [Microarchitecture](docs/microarchitecture.md) | Microcoded control unit and execution |
 | [Memory Map](docs/memory-map.md) | Memory address allocation |
